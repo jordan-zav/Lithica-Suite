@@ -4,6 +4,8 @@
 
 # Lithica Spectra
 
+> **Discontinued project.** Development of Lithica Spectra ended in December 2026. This page is kept for reference.
+
 **From satellite scenes to interpretation.** Organize study areas and scenes for acquisition, multiband visualization and local desktop spectral processing.
 
 ## What you can do
@@ -17,7 +19,7 @@
 
 Band availability depends on the product and each file's metadata. Review coefficients and inputs before running a recipe. Resampling does not add spatial detail. No verified public installer is available.
 
-**Status:** In development.
+**Status:** Discontinued.
 
 [More information on GisGeo Dev](https://gisgeo.dev/portfolio/lithica-spectra/).
 

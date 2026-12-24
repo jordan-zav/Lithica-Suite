@@ -21,8 +21,8 @@ Para instalar Cloud Sync desde el ZIP, abre QGIS y entra en Complementos → Adm
 | Producto | Dónde consultar su alcance |
 | --- | --- |
 | Notebook | [Lectura, anotación, estudio y Lab local](apps/LITHICA_NOTEBOOK.md). Todavía no se ofrece una descarga pública verificada. |
-| GeoModeller | [Modelamiento geológico 3D](apps/LITHICA_GEOMODELLER.md). En desarrollo. |
-| Spectra | [Teledetección y análisis espectral](apps/LITHICA_SPECTRA.md). En desarrollo. |
+| GeoModeller | [Modelamiento geológico 3D](apps/LITHICA_GEOMODELLER.md). Proyecto descontinuado. |
+| Spectra | [Teledetección y análisis espectral](apps/LITHICA_SPECTRA.md). Proyecto descontinuado. |
 | Academy | [Rutas de aprendizaje](apps/LITHICA_ACADEMY.md). Material educativo en español. |
 | GeoTech Community | [Repositorio público](https://github.com/jordan-zav/Lithica-GeoTech-Community). Edición independiente; consulta su licencia y sus propios canales. |
 

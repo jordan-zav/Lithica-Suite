@@ -4,6 +4,8 @@
 
 # Lithica Spectra
 
+> **Proyecto descontinuado.** Lithica Spectra dejó de desarrollarse en diciembre de 2026. Esta página se conserva como referencia.
+
 **De la escena satelital a la interpretación.** Organiza áreas de estudio y escenas para adquisición, visualización multibanda y procesamiento espectral local de escritorio.
 
 ## Qué puedes hacer
@@ -17,7 +19,7 @@
 
 La disponibilidad de bandas depende del producto y de los metadatos de cada archivo. Revisa coeficientes y entradas antes de ejecutar una receta. El remuestreo no añade detalle espacial. No hay un instalador público verificado.
 
-**Estado:** En desarrollo.
+**Estado:** Descontinuado.
 
 [Más información en GisGeo Dev](https://gisgeo.dev/es/portfolio/lithica-spectra/).
 

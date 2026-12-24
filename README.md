@@ -10,22 +10,20 @@
 
 ## A family of geoscience tools
 
-Lithica brings together applications and resources for field geology, mapping, geotechnics, scientific reading, modeling and remote sensing. Each tool supports part of the workflow: recording evidence in context, building maps, consulting references or exploring an interpretation.
+Lithica brings together applications and resources for field geology, mapping, geotechnics and scientific reading. Each tool supports part of the workflow: recording evidence in context, building maps, consulting references or exploring an interpretation.
 
 Local work and offline preparation are central to the field applications. Account features, data acquisition and synchronization have their own connectivity requirements.
 
 <table>
 <tr>
-<td align="center" width="25%"><a href="apps/en/LITHICA_EXPLORER.md"><img src="assets/logos/explorer-1dfa2c29.png" width="88" height="88" alt="Lithica Explorer logo"></a><br><strong>Explorer</strong><br><sub>Your geological field notebook</sub></td>
-<td align="center" width="25%"><a href="apps/en/LITHICA_MAPPER.md"><img src="assets/logos/mapper.png" width="88" height="88" alt="Lithica Mapper logo"></a><br><strong>Mapper</strong><br><sub>Geological mapping with a stylus</sub></td>
-<td align="center" width="25%"><a href="apps/en/LITHICA_ATLAS.md"><img src="assets/logos/atlas.png" width="88" height="88" alt="Lithica Atlas logo"></a><br><strong>Atlas</strong><br><sub>Geoscience reference at hand</sub></td>
-<td align="center" width="25%"><a href="apps/en/LITHICA_NOTEBOOK.md"><img src="assets/logos/notebook.png" width="88" height="88" alt="Lithica Notebook logo"></a><br><strong>Notebook</strong><br><sub>Read, annotate, study and compute</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_EXPLORER.md"><img src="assets/logos/explorer-1dfa2c29.png" width="88" height="88" alt="Lithica Explorer logo"></a><br><strong>Explorer</strong><br><sub>Your geological field notebook</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_MAPPER.md"><img src="assets/logos/mapper.png" width="88" height="88" alt="Lithica Mapper logo"></a><br><strong>Mapper</strong><br><sub>Geological mapping with a stylus</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_ATLAS.md"><img src="assets/logos/atlas.png" width="88" height="88" alt="Lithica Atlas logo"></a><br><strong>Atlas</strong><br><sub>Geoscience reference at hand</sub></td>
 </tr>
 <tr>
-<td align="center" width="25%"><a href="apps/en/LITHICA_GEOTECH.md"><img src="assets/logos/geotech.png" width="88" height="88" alt="Lithica GeoTech logo"></a><br><strong>GeoTech</strong><br><sub>Geotechnical reference and assessment</sub></td>
-<td align="center" width="25%"><a href="apps/en/LITHICA_CLOUD_SYNC.md"><img src="assets/logos/cloud-sync.png" width="88" height="88" alt="Lithica Cloud Sync logo"></a><br><strong>Cloud Sync</strong><br><sub>From field backups to QGIS</sub></td>
-<td align="center" width="25%"><a href="apps/en/LITHICA_GEOMODELLER.md"><img src="assets/logos/geomodeller.png" width="88" height="88" alt="Lithica GeoModeller logo"></a><br><strong>GeoModeller</strong><br><sub>Geological interpretation in three dimensions</sub></td>
-<td align="center" width="25%"><a href="apps/en/LITHICA_SPECTRA.md"><img src="assets/logos/spectra.png" width="88" height="88" alt="Lithica Spectra logo"></a><br><strong>Spectra</strong><br><sub>From satellite scenes to interpretation</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_NOTEBOOK.md"><img src="assets/logos/notebook.png" width="88" height="88" alt="Lithica Notebook logo"></a><br><strong>Notebook</strong><br><sub>Read, annotate, study and compute</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_GEOTECH.md"><img src="assets/logos/geotech.png" width="88" height="88" alt="Lithica GeoTech logo"></a><br><strong>GeoTech</strong><br><sub>Geotechnical reference and assessment</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_CLOUD_SYNC.md"><img src="assets/logos/cloud-sync.png" width="88" height="88" alt="Lithica Cloud Sync logo"></a><br><strong>Cloud Sync</strong><br><sub>From field backups to QGIS</sub></td>
 </tr>
 </table>
 
@@ -41,8 +39,6 @@ The family also includes **[Academy](apps/en/LITHICA_ACADEMY.md)**, with Spanish
 | Read, annotate and study | [Notebook](apps/en/LITHICA_NOTEBOOK.md) | Scientific documents, PDF ink, planning and optional on-device Python. |
 | Assess a rock mass | [GeoTech](apps/en/LITHICA_GEOTECH.md) | RMR, Q-System, Hoek-Brown and technical references. |
 | Open field backups in QGIS | [Cloud Sync](apps/en/LITHICA_CLOUD_SYNC.md) | Read Explorer and Mapper projects from Google Drive. |
-| Explore a 3D geological model | [GeoModeller](apps/en/LITHICA_GEOMODELLER.md) | Implicit interpretation, topography and three-dimensional visualization. |
-| Analyze scenes and bands | [Spectra](apps/en/LITHICA_SPECTRA.md) | Acquisition and local spectral processing. |
 | Follow guided exercises | [Academy](apps/en/LITHICA_ACADEMY.md) | Leapfrog Geo, Oasis montaj and GravMag modules. |
 | Explore the open geotechnical edition | [GeoTech Community](apps/en/LITHICA_GEOTECH_COMMUNITY.md) | Community source code with its own license and development. |
 
@@ -83,7 +79,7 @@ Applications keep their own projects. Cloud Sync is a read-only bridge to QGIS: 
 
 ## Downloads and availability
 
-**Explorer, Mapper and Atlas** are available on Google Play for Android. **GeoTech** offers access through closed testing. **Cloud Sync** is distributed as a QGIS plugin. Notebook, GeoModeller and Spectra remain in development; Academy is educational material.
+**Explorer, Mapper and Atlas** are available on Google Play for Android. **GeoTech** offers access through closed testing. **Cloud Sync** is distributed as a QGIS plugin. Notebook remains in development; Academy is educational material.
 
 See **[Downloads and access](RELEASES.en.md)** for the appropriate channel. Platform support in a project does not establish that a public installer is already available.
 
