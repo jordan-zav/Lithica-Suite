@@ -27,7 +27,7 @@ El trabajo local y la preparación offline son centrales en las aplicaciones de 
 </tr>
 </table>
 
-También forman parte de la familia **[Academy](apps/LITHICA_ACADEMY.md)**, con rutas educativas en español, y **[GeoTech Community](apps/LITHICA_GEOTECH_COMMUNITY.md)**, una edición comunitaria independiente bajo GPL.
+También forma parte de la familia **[Academy](apps/LITHICA_ACADEMY.md)**, con rutas educativas en español.
 
 ## Encuentra tu herramienta
 
@@ -40,7 +40,6 @@ También forman parte de la familia **[Academy](apps/LITHICA_ACADEMY.md)**, con 
 | Evaluar un macizo rocoso | [GeoTech](apps/LITHICA_GEOTECH.md) | RMR, Q-System, Hoek-Brown y referencias técnicas. |
 | Abrir respaldos de campo en QGIS | [Cloud Sync](apps/LITHICA_CLOUD_SYNC.md) | Lectura de proyectos Explorer y Mapper desde Google Drive. |
 | Seguir prácticas guiadas | [Academy](apps/LITHICA_ACADEMY.md) | Módulos de Leapfrog Geo, Oasis montaj y GravMag. |
-| Consultar la edición geotécnica abierta | [GeoTech Community](apps/LITHICA_GEOTECH_COMMUNITY.md) | Código comunitario, con licencia y evolución propias. |
 
 ## Explora las aplicaciones
 

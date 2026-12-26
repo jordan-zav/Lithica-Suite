@@ -27,7 +27,7 @@ Local work and offline preparation are central to the field applications. Accoun
 </tr>
 </table>
 
-The family also includes **[Academy](apps/en/LITHICA_ACADEMY.md)**, with Spanish-language learning paths, and **[GeoTech Community](apps/en/LITHICA_GEOTECH_COMMUNITY.md)**, an independent community edition under the GPL.
+The family also includes **[Academy](apps/en/LITHICA_ACADEMY.md)**, with Spanish-language learning paths.
 
 ## Find your tool
 
@@ -40,7 +40,6 @@ The family also includes **[Academy](apps/en/LITHICA_ACADEMY.md)**, with Spanish
 | Assess a rock mass | [GeoTech](apps/en/LITHICA_GEOTECH.md) | RMR, Q-System, Hoek-Brown and technical references. |
 | Open field backups in QGIS | [Cloud Sync](apps/en/LITHICA_CLOUD_SYNC.md) | Read Explorer and Mapper projects from Google Drive. |
 | Follow guided exercises | [Academy](apps/en/LITHICA_ACADEMY.md) | Leapfrog Geo, Oasis montaj and GravMag modules. |
-| Explore the open geotechnical edition | [GeoTech Community](apps/en/LITHICA_GEOTECH_COMMUNITY.md) | Community source code with its own license and development. |
 
 ## Explore the apps
 
