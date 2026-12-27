@@ -9,7 +9,7 @@ Las marcas e imágenes identifican productos de GisGeo Dev. Su presencia en este
 [Volver al catálogo](../README.es.md).
 
 
-Los banners de Explorer, Atlas y Mapper en inglés son composiciones vectoriales exportadas a PNG con los logos originales, capacidades documentadas e ilustraciones esquemáticas de campo, consulta y cartografía. No representan capturas nuevas de una versión de la app.
+Los banners de Explorer, Atlas, Mapper y Cloud Sync de la carpeta showcase son los mismos que publica gisgeo.dev, en español e inglés. Los archivos terminados en rounded y mapper.webp son material anterior.
 
 
 Los distintivos de Google Play en inglés y español se descargaron sin modificar de [Google Play](https://play.google.com/intl/en_us/badges/). Google Play y su logo son marcas de Google LLC. Los botones de descarga QGIS y solicitud de acceso a GeoTech son recursos propios de navegación.

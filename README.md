@@ -16,7 +16,7 @@ Local work and offline preparation are central to the field applications. Accoun
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="apps/en/LITHICA_EXPLORER.md"><img src="assets/logos/explorer-1dfa2c29.png" width="88" height="88" alt="Lithica Explorer logo"></a><br><strong>Explorer</strong><br><sub>Your geological field notebook</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_EXPLORER.md"><img src="assets/logos/explorer.png" width="88" height="88" alt="Lithica Explorer logo"></a><br><strong>Explorer</strong><br><sub>Your geological field notebook</sub></td>
 <td align="center" width="33%"><a href="apps/en/LITHICA_MAPPER.md"><img src="assets/logos/mapper.png" width="88" height="88" alt="Lithica Mapper logo"></a><br><strong>Mapper</strong><br><sub>Geological mapping with a stylus</sub></td>
 <td align="center" width="33%"><a href="apps/en/LITHICA_ATLAS.md"><img src="assets/logos/atlas.png" width="88" height="88" alt="Lithica Atlas logo"></a><br><strong>Atlas</strong><br><sub>Geoscience reference at hand</sub></td>
 </tr>

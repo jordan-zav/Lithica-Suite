@@ -8,9 +8,9 @@ Choose each product's official channel. Applications and components are distribu
 
 | Product | Availability | Link |
 | --- | --- | --- |
-| Explorer | Google Play for Android | [Open Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicaexplorer) |
-| Mapper | Google Play for Android | [Open Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicamapper) |
-| Atlas | Google Play for Android | [Open Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithica.atlas) |
+| Explorer | Google Play for Android · v2.3.0 | [Open Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicaexplorer) |
+| Mapper | Google Play for Android · v2.3.1 | [Open Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicamapper) |
+| Atlas | Google Play for Android · v2.2.1 | [Open Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithica.atlas) |
 | GeoTech | Closed testing; an eligible account is required | [Request access](https://forms.gle/GtNmVjVvpPzs2q5u6) |
 | Cloud Sync | QGIS 3.34 or later | [Download ZIP 2.1.0](https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.0/Lithica.Cloud.Sync-2.1.0.zip) · [Releases](https://github.com/jordan-zav/Lithica-Cloud-Sync/releases) |
 
@@ -28,6 +28,6 @@ To install Cloud Sync from a ZIP, open QGIS and choose Plugins → Manage and In
 
 No verified Windows installer is offered here. Windows support in a project and a public download are different states. Described features may vary with the distributed version.
 
-Availability reviewed October 26, 2026. For updates and questions, visit [GisGeo Dev](https://gisgeo.dev/portfolio/lithica-suite/) or the [contact page](https://gisgeo.dev/contact/).
+Availability and versions reviewed December 27, 2026. For updates and questions, visit [GisGeo Dev](https://gisgeo.dev/portfolio/lithica-suite/) or the [contact page](https://gisgeo.dev/contact/).
 
 [Back to Lithica Suite](README.md).

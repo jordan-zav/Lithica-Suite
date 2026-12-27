@@ -16,7 +16,7 @@ El trabajo local y la preparación offline son centrales en las aplicaciones de 
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="apps/LITHICA_EXPLORER.md"><img src="assets/logos/explorer-1dfa2c29.png" width="88" height="88" alt="Logo de Lithica Explorer"></a><br><strong>Explorer</strong><br><sub>Tu cuaderno de campo geológico</sub></td>
+<td align="center" width="33%"><a href="apps/LITHICA_EXPLORER.md"><img src="assets/logos/explorer.png" width="88" height="88" alt="Logo de Lithica Explorer"></a><br><strong>Explorer</strong><br><sub>Tu cuaderno de campo geológico</sub></td>
 <td align="center" width="33%"><a href="apps/LITHICA_MAPPER.md"><img src="assets/logos/mapper.png" width="88" height="88" alt="Logo de Lithica Mapper"></a><br><strong>Mapper</strong><br><sub>Cartografía geológica con lápiz</sub></td>
 <td align="center" width="33%"><a href="apps/LITHICA_ATLAS.md"><img src="assets/logos/atlas.png" width="88" height="88" alt="Logo de Lithica Atlas"></a><br><strong>Atlas</strong><br><sub>Referencia geocientífica a mano</sub></td>
 </tr>

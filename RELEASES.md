@@ -8,9 +8,9 @@ Elige el canal oficial de cada producto. Las aplicaciones y los componentes se d
 
 | Producto | Disponibilidad | Enlace |
 | --- | --- | --- |
-| Explorer | Google Play para Android | [Abrir Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicaexplorer) |
-| Mapper | Google Play para Android | [Abrir Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicamapper) |
-| Atlas | Google Play para Android | [Abrir Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithica.atlas) |
+| Explorer | Google Play para Android · v2.3.0 | [Abrir Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicaexplorer) |
+| Mapper | Google Play para Android · v2.3.1 | [Abrir Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithicamapper) |
+| Atlas | Google Play para Android · v2.2.1 | [Abrir Google Play](https://play.google.com/store/apps/details?id=com.gisgeodev.lithica.atlas) |
 | GeoTech | Prueba cerrada; requiere acceso habilitado | [Solicitar acceso](https://forms.gle/GtNmVjVvpPzs2q5u6) |
 | Cloud Sync | Plugin para QGIS 3.34 o posterior | [Descargar ZIP 2.1.0](https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.0/Lithica.Cloud.Sync-2.1.0.zip) · [Releases](https://github.com/jordan-zav/Lithica-Cloud-Sync/releases) |
 
@@ -28,6 +28,6 @@ Para instalar Cloud Sync desde el ZIP, abre QGIS y entra en Complementos → Adm
 
 No se ofrece aquí un instalador Windows verificado. El soporte Windows de un proyecto y una descarga pública son estados diferentes. Las funciones descritas pueden variar según la versión distribuida.
 
-Disponibilidad revisada el 26 de octubre de 2026. Para novedades o consultas, visita [GisGeo Dev](https://gisgeo.dev/es/portfolio/lithica-suite/) o utiliza la [página de contacto](https://gisgeo.dev/es/contact/).
+Disponibilidad y versiones revisadas el 27 de diciembre de 2026. Para novedades o consultas, visita [GisGeo Dev](https://gisgeo.dev/es/portfolio/lithica-suite/) o utiliza la [página de contacto](https://gisgeo.dev/es/contact/).
 
 [Volver a Lithica Suite](README.es.md).
