@@ -4,7 +4,7 @@
 
 # Lithica Cloud Sync
 
-<img src="../assets/showcase/cloud-sync-banner.es.webp" width="100%" alt="Lithica Cloud Sync">
+<img src="../assets/showcase/cloud-sync-card.es.webp" width="100%" alt="Lithica Cloud Sync: tus datos de campo en QGIS">
 
 **Del respaldo de campo a QGIS.** Encuentra y abre en QGIS las copias de proyectos que Explorer y Mapper han guardado en tu Google Drive.
 

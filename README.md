@@ -69,7 +69,7 @@ Draw, organize and exchange geological maps.
 
 Open Explorer and Mapper projects stored in Google Drive in QGIS, with their photos, video and audio.
 
-<a href="apps/en/LITHICA_CLOUD_SYNC.md"><img src="assets/showcase/cloud-sync-banner.en.webp" width="100%" alt="Lithica Cloud Sync with a field project open in QGIS"></a>
+<a href="apps/en/LITHICA_CLOUD_SYNC.md"><img src="assets/showcase/cloud-sync-card.en.webp" width="100%" alt="Lithica Cloud Sync: your field data in QGIS"></a>
 
 <a href="https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.0/Lithica.Cloud.Sync-2.1.0.zip"><img src="assets/badges/qgis-en.svg" width="260" alt="Download Cloud Sync for QGIS"></a>
 

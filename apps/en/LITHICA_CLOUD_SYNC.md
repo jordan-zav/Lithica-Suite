@@ -4,7 +4,7 @@
 
 # Lithica Cloud Sync
 
-<img src="../../assets/showcase/cloud-sync-banner.en.webp" width="100%" alt="Lithica Cloud Sync">
+<img src="../../assets/showcase/cloud-sync-card.en.webp" width="100%" alt="Lithica Cloud Sync: your field data in QGIS">
 
 **From field backups to QGIS.** Find and open Explorer and Mapper project backups stored in your Google Drive directly in QGIS.
 
