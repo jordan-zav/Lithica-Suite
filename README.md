@@ -71,7 +71,7 @@ Open Explorer and Mapper projects stored in Google Drive in QGIS, with their pho
 
 <a href="apps/en/LITHICA_CLOUD_SYNC.md"><img src="assets/showcase/cloud-sync-card.en.webp" width="100%" alt="Lithica Cloud Sync: your field data in QGIS"></a>
 
-<a href="https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.0/Lithica.Cloud.Sync-2.1.0.zip"><img src="assets/badges/qgis-en.svg" width="260" alt="Download Cloud Sync for QGIS"></a>
+<a href="https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.1/Lithica.Cloud.Sync-2.1.1.zip"><img src="assets/badges/qgis-en.svg" width="260" alt="Download Cloud Sync for QGIS"></a>
 
 ## From fieldwork to the desktop
 
@@ -88,7 +88,7 @@ Applications keep their own projects. Cloud Sync is a read-only bridge to QGIS: 
 
 See **[Downloads and access](RELEASES.en.md)** for the appropriate channel. Platform support in a project does not establish that a public installer is already available.
 
-<p><a href="https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.0/Lithica.Cloud.Sync-2.1.0.zip"><img src="assets/badges/qgis-en.svg" width="260" alt="Download Cloud Sync for QGIS"></a> <a href="https://forms.gle/GtNmVjVvpPzs2q5u6"><img src="assets/badges/beta-en.svg" width="260" alt="Request GeoTech closed-testing access"></a></p>
+<p><a href="https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.1/Lithica.Cloud.Sync-2.1.1.zip"><img src="assets/badges/qgis-en.svg" width="260" alt="Download Cloud Sync for QGIS"></a> <a href="https://forms.gle/GtNmVjVvpPzs2q5u6"><img src="assets/badges/beta-en.svg" width="260" alt="Request GeoTech closed-testing access"></a></p>
 
 ## Frequently asked questions
 
