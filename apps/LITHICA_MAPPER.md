@@ -15,6 +15,14 @@
 - GeoPackage, importación vectorial, georreferenciación de imágenes y PDF.
 - Mapas preparados offline, terreno, columnas estratigráficas y exportación GIS.
 
+## Primeros pasos
+
+1. Instala la app en una tableta Android e inicia sesión con conexión.
+2. Crea un proyecto y elige el sistema de referencia de coordenadas.
+3. Importa la base (GeoPackage, Shapefile, KML, imagen o PDF) y georreferénciala si hace falta.
+4. Dibuja contactos, fallas, unidades y símbolos con el lápiz; navega con los dedos.
+5. Exporta como capas vectoriales o GeoPDF.
+
 ## Uso y disponibilidad
 
 Comprueba unidades, datum y SRC al combinar datos. La cuenta se verifica con conexión; el trabajo local preparado puede continuar offline. Drive es opcional y sus copias pueden leerse en QGIS mediante Cloud Sync.

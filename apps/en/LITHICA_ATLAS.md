@@ -15,6 +15,14 @@
 - Six interface languages, with fallback when a record has no translation.
 - A catalog installed in modules, available locally during a verified session.
 
+## Getting started
+
+1. Install the app from Google Play and sign in while online.
+2. Download the catalog and let it finish; it needs free storage.
+3. Search by name or filter by collection and properties.
+4. Open a record to see images, diagnostic data and references.
+5. To recognise a sample, use field identification and check the result against the record.
+
 ## Use and availability
 
 Initial setup requires connectivity, free storage and time to download the catalog. Sign-in and account renewal require online verification. Translation availability varies by record; references support professional judgment.

@@ -15,6 +15,14 @@
 - Herramientas estructurales, clasificación de rocas y diagramas de apoyo.
 - Exportación de información y respaldo opcional de proyectos en Google Drive.
 
+## Primeros pasos
+
+1. Instala la app desde Google Play e inicia sesión con conexión.
+2. Crea un proyecto y comprueba que quede activo.
+3. Antes de salir, prepara el área e importa las capas que necesites sin conexión.
+4. En campo, crea observaciones desde el mapa y añade fotos, video o notas de voz.
+5. Exporta a GIS o respalda el proyecto en Google Drive.
+
 ## Uso y disponibilidad
 
 Prepara las áreas y sus archivos antes de salir a campo. El primer acceso, la renovación de cuenta, las fuentes online y Drive requieren conexión. Importar una capa para visualizarla no implica que todas sus geometrías se puedan editar.

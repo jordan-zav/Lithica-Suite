@@ -15,6 +15,14 @@
 - Structural tools, rock classification and supporting diagrams.
 - GIS export and optional project backups in Google Drive.
 
+## Getting started
+
+1. Install the app from Google Play and sign in while online.
+2. Create a project and check that it is the active one.
+3. Before leaving, prepare the area and import the layers you need offline.
+4. In the field, create observations from the map and add photos, video or voice notes.
+5. Export to GIS or back up the project to Google Drive.
+
 ## Use and availability
 
 Prepare areas and files before leaving coverage. First sign-in, account renewal, online sources and Drive need connectivity. Importing a display layer does not mean all of its geometries become editable.

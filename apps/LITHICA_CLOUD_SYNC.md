@@ -18,6 +18,14 @@
 - Fotos, videos y audios ordenados por estación, junto a los datos tomados en el punto.
 - Interfaz en español o inglés; en Windows la sesión de Google se conserva.
 
+## Primeros pasos
+
+1. Descarga el ZIP publicado e instálalo en QGIS: Complementos, Administrar e instalar complementos, Instalar a partir de ZIP.
+2. Abre el panel, pulsa Conectar y autoriza tu cuenta de Google Drive.
+3. Pulsa Actualizar lista y elige un proyecto.
+4. Pulsa Descargar y abrir; las capas quedan agrupadas por aplicación.
+5. Sin conexión, cambia el origen a En esta computadora.
+
 ## Uso y disponibilidad
 
 Requiere QGIS 3.34 o posterior. El acceso a Drive es de solo lectura: los cambios realizados en QGIS no regresan automáticamente a Explorer o Mapper. Conserva respaldos independientes de tus campañas.

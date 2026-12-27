@@ -15,6 +15,14 @@
 - Interfaz en seis idiomas; el contenido utiliza fallback cuando falta una traducción.
 - Catálogo instalado por módulos y consulta local durante una sesión verificada.
 
+## Primeros pasos
+
+1. Instala la app desde Google Play e inicia sesión con conexión.
+2. Descarga el catálogo y espera a que termine; necesita espacio libre.
+3. Busca por nombre o filtra por colección y propiedades.
+4. Abre una ficha para ver imágenes, datos de diagnóstico y referencias.
+5. Para reconocer una muestra, usa la identificación de campo y contrasta con la ficha.
+
 ## Uso y disponibilidad
 
 La preparación inicial requiere conexión, espacio libre y tiempo para descargar el catálogo. El acceso y su renovación requieren verificación online. La disponibilidad de una traducción depende de cada ficha; las referencias apoyan el criterio profesional.

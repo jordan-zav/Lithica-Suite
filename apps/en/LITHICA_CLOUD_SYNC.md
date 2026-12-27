@@ -18,6 +18,14 @@
 - Photos, video and audio grouped by station, next to the data recorded at the point.
 - English or Spanish interface; Windows keeps your Google sign-in.
 
+## Getting started
+
+1. Download the released ZIP and install it in QGIS: Plugins, Manage and Install Plugins, Install from ZIP.
+2. Open the panel, press Connect and authorise your Google Drive account.
+3. Refresh the list and pick a project.
+4. Download and open it; layers are grouped by application.
+5. Offline, switch the source to the copies on this computer.
+
 ## Use and availability
 
 Requires QGIS 3.34 or later. Drive access is read-only: changes made in QGIS are not automatically sent back to Explorer or Mapper. Keep independent backups of important campaigns.

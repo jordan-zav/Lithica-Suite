@@ -15,6 +15,14 @@
 - GeoPackage, vector import, and image and PDF georeferencing.
 - Prepared offline maps, terrain, stratigraphic columns and GIS export.
 
+## Getting started
+
+1. Install the app on an Android tablet and sign in while online.
+2. Create a project and choose its coordinate reference system.
+3. Import your base (GeoPackage, Shapefile, KML, image or PDF) and georeference it if needed.
+4. Draw contacts, faults, units and symbols with the stylus; navigate with your fingers.
+5. Export as vector layers or GeoPDF.
+
 ## Use and availability
 
 Check units, datum and coordinate reference systems when combining data. Account verification needs connectivity; prepared local work can continue offline. Drive is optional and its backups can be read in QGIS through Cloud Sync.

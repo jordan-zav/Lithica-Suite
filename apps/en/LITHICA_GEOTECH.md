@@ -15,6 +15,14 @@
 - ISRM suggested methods and reference properties with context.
 - Engineer and Expert modes, with local project and structure records.
 
+## Getting started
+
+1. Request closed-testing access and accept the invitation.
+2. Create or open a project and pick the work area.
+3. Enter measured data in RMR, Q-System or Hoek-Brown, with units.
+4. Switch on the analyses you want in the project and the report.
+5. Check Expert mode to see equations and references.
+
 ## Use and availability
 
 Results depend on inputs, units and the method version. Reference properties do not replace project measurements. Closed testing requires an eligible account; Community is a separate edition.
