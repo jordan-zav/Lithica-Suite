@@ -4,6 +4,8 @@
 
 # Lithica Atlas
 
+<img src="../../assets/showcase/atlas-banner.en.webp" width="100%" alt="Lithica Atlas">
+
 **Geoscience reference at hand.** Explore minerals, rocks, textures, fossils, structures and other geoscience collections through visual records and bibliographic references.
 
 ## What you can do
@@ -17,12 +19,10 @@
 
 Initial setup requires connectivity, free storage and time to download the catalog. Sign-in and account renewal require online verification. Translation availability varies by record; references support professional judgment.
 
-**Status:** Available on Google Play.
+**Status:** Available on Google Play · v2.2.1.
 
 <a href="https://play.google.com/store/apps/details?id=com.gisgeodev.lithica.atlas"><img src="../../assets/badges/google-play-en.png" width="180" alt="Get it on Google Play"></a>
 
 [More information on GisGeo Dev](https://gisgeo.dev/portfolio/lithica-atlas/).
-
-<img src="../../assets/showcase/atlas.en.rounded.png" width="100%" alt="English presentation of Atlas with schematic reference cards, a mineral and an open book.">
 
 [Downloads and access](../../RELEASES.en.md) · [All tools](../../README.md).

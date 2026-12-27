@@ -4,6 +4,8 @@
 
 # Lithica Mapper
 
+<img src="../assets/showcase/mapper-banner.es.webp" width="100%" alt="Lithica Mapper">
+
 **Cartografía geológica con lápiz.** Dibuja unidades, contactos, fallas y estructuras sobre un espacio cartográfico pensado para tablets Android, con edición por lápiz y navegación táctil.
 
 ## Qué puedes hacer
@@ -17,13 +19,9 @@
 
 Comprueba unidades, datum y SRC al combinar datos. La cuenta se verifica con conexión; el trabajo local preparado puede continuar offline. Drive es opcional y sus copias pueden leerse en QGIS mediante Cloud Sync.
 
-**Estado:** Disponible en Google Play.
+**Estado:** Disponible en Google Play · v2.3.1.
 
 <a href="https://play.google.com/store/apps/details?id=com.gisgeodev.lithicamapper"><img src="../assets/badges/google-play-es.png" width="180" alt="Disponible en Google Play"></a>
-
-<img src="../assets/showcase/mapper.webp" width="100%" alt="Presentación de Lithica Mapper con edición cartográfica en tablet.">
-
-Material ilustrativo; la interfaz puede variar según la versión.
 
 [Más información en GisGeo Dev](https://gisgeo.dev/es/portfolio/lithica-mapper/).
 

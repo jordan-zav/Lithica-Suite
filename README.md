@@ -25,7 +25,7 @@ Local work and offline preparation are central to the field applications. Accoun
 </tr>
 </table>
 
-The family also includes **[Academy](apps/en/LITHICA_ACADEMY.md)**, with Spanish-language learning paths.
+The family also includes **[Academy](apps/en/LITHICA_ACADEMY.md)**, with Spanish-language learning paths, in planning and development.
 
 ## Find your tool
 
@@ -84,7 +84,7 @@ Applications keep their own projects. Cloud Sync is a read-only bridge to QGIS: 
 
 ## Downloads and availability
 
-**Explorer, Mapper and Atlas** are available on Google Play for Android. **GeoTech** offers access through closed testing. **Cloud Sync** is distributed as a QGIS plugin. Notebook remains in development; Academy is educational material.
+**Explorer, Mapper and Atlas** are available on Google Play for Android. **GeoTech** offers access through closed testing. **Cloud Sync** is distributed as a QGIS plugin. Notebook remains in development; Academy is in planning and development.
 
 See **[Downloads and access](RELEASES.en.md)** for the appropriate channel. Platform support in a project does not establish that a public installer is already available.
 

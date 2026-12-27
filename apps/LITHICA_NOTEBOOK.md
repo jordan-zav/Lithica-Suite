@@ -4,6 +4,8 @@
 
 # Lithica Notebook
 
+<img src="../assets/showcase/notebook-banner.es.webp" width="100%" alt="Lithica Notebook">
+
 **Lee, anota, estudia y calcula.** Reúne lectura de documentos científicos, anotaciones PDF, una biblioteca de trabajo, agenda de estudio y ejecución opcional de notebooks en el propio dispositivo.
 
 ## Qué puedes hacer

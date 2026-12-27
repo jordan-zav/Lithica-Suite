@@ -4,6 +4,8 @@
 
 # Lithica Explorer
 
+<img src="../../assets/showcase/explorer-banner.en.webp" width="100%" alt="Lithica Explorer">
+
 **Your geological field notebook.** Record observations with their spatial context: location, photographs, geometry and descriptions within a field project.
 
 ## What you can do
@@ -17,14 +19,12 @@
 
 Prepare areas and files before leaving coverage. First sign-in, account renewal, online sources and Drive need connectivity. Importing a display layer does not mean all of its geometries become editable.
 
-**Status:** Available on Google Play.
+**Status:** Available on Google Play · v2.3.0.
 
 <a href="https://play.google.com/store/apps/details?id=com.gisgeodev.lithicaexplorer"><img src="../../assets/badges/google-play-en.png" width="180" alt="Get it on Google Play"></a>
 
 [User manual](https://gisgeo.dev/portfolio/lithica-explorer/manual/).
 
 [More information on GisGeo Dev](https://gisgeo.dev/portfolio/lithica-explorer/).
-
-<img src="../../assets/showcase/explorer.en.rounded.png" width="100%" alt="English presentation of Explorer with a schematic field map and location markers.">
 
 [Downloads and access](../../RELEASES.en.md) · [All tools](../../README.md).

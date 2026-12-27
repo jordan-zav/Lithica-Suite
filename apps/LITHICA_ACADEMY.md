@@ -4,7 +4,7 @@
 
 **Aprende con datos y prácticas.** Rutas de aprendizaje en español para geociencias, con ejercicios, fuentes de referencia y controles de calidad.
 
-## Qué puedes hacer
+## Qué incluirá
 
 - Fundamentos de Leapfrog Geo: sondajes, GIS, topografía y modelos geológicos.
 - Oasis montaj con Mt Palmer: preparación, procesamiento e interpretación.
@@ -15,7 +15,7 @@
 
 Es contenido educativo, no una aplicación Android. Las clases conservan la edición y versión de referencia de cada módulo. Utiliza datos públicos, sintéticos o autorizados; los programas citados mantienen sus propios términos y marcas.
 
-**Estado:** Material educativo.
+**Estado:** En planeamiento y desarrollo.
 
 [Más información en GisGeo Dev](https://gisgeo.dev/es/portfolio/lithica-academy/).
 

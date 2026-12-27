@@ -4,6 +4,8 @@
 
 # Lithica Explorer
 
+<img src="../assets/showcase/explorer-banner.es.webp" width="100%" alt="Lithica Explorer">
+
 **Tu cuaderno de campo geológico.** Registra lo que observas y conserva su contexto espacial: ubicación, fotografías, geometría y descripción dentro del proyecto de campo.
 
 ## Qué puedes hacer
@@ -17,7 +19,7 @@
 
 Prepara las áreas y sus archivos antes de salir a campo. El primer acceso, la renovación de cuenta, las fuentes online y Drive requieren conexión. Importar una capa para visualizarla no implica que todas sus geometrías se puedan editar.
 
-**Estado:** Disponible en Google Play.
+**Estado:** Disponible en Google Play · v2.3.0.
 
 <a href="https://play.google.com/store/apps/details?id=com.gisgeodev.lithicaexplorer"><img src="../assets/badges/google-play-es.png" width="180" alt="Disponible en Google Play"></a>
 

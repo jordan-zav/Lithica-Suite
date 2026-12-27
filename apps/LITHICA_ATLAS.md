@@ -4,6 +4,8 @@
 
 # Lithica Atlas
 
+<img src="../assets/showcase/atlas-banner.es.webp" width="100%" alt="Lithica Atlas">
+
 **Referencia geocientífica a mano.** Consulta minerales, rocas, texturas, fósiles, estructuras y otras colecciones geocientíficas con fichas visuales y referencias bibliográficas.
 
 ## Qué puedes hacer
@@ -17,7 +19,7 @@
 
 La preparación inicial requiere conexión, espacio libre y tiempo para descargar el catálogo. El acceso y su renovación requieren verificación online. La disponibilidad de una traducción depende de cada ficha; las referencias apoyan el criterio profesional.
 
-**Estado:** Disponible en Google Play.
+**Estado:** Disponible en Google Play · v2.2.1.
 
 <a href="https://play.google.com/store/apps/details?id=com.gisgeodev.lithica.atlas"><img src="../assets/badges/google-play-es.png" width="180" alt="Disponible en Google Play"></a>
 

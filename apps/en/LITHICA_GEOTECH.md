@@ -4,6 +4,8 @@
 
 # Lithica GeoTech
 
+<img src="../../assets/showcase/geotech-banner.en.webp" width="100%" alt="Lithica GeoTech">
+
 **Geotechnical reference and assessment.** Bring material references, rock-mass classifications and strength criteria into a technical workspace for field and office work.
 
 ## What you can do

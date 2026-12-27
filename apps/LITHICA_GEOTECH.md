@@ -4,6 +4,8 @@
 
 # Lithica GeoTech
 
+<img src="../assets/showcase/geotech-banner.es.webp" width="100%" alt="Lithica GeoTech">
+
 **Consulta y evaluación geotécnica.** Organiza referencias de materiales, clasificaciones de macizos rocosos y criterios de resistencia en un espacio técnico para campo y gabinete.
 
 ## Qué puedes hacer
