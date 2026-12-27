@@ -1,6 +1,6 @@
 [Español](../LITHICA_GEOTECH.md) · **English**
 
-<p><img src="../../assets/logos/geotech.png" width="88" height="88" alt="Lithica GeoTech logo"></p>
+<p><img src="../../assets/logos/geotech-color.png" width="88" height="88" alt="Lithica GeoTech logo"></p>
 
 # Lithica GeoTech
 

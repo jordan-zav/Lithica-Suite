@@ -1,6 +1,6 @@
 [Español](../LITHICA_MAPPER.md) · **English**
 
-<p><img src="../../assets/logos/mapper.png" width="88" height="88" alt="Lithica Mapper logo"></p>
+<p><img src="../../assets/logos/mapper-color.png" width="88" height="88" alt="Lithica Mapper logo"></p>
 
 # Lithica Mapper
 

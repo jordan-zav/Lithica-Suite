@@ -1,6 +1,6 @@
 **Español** · [English](en/LITHICA_NOTEBOOK.md)
 
-<p><img src="../assets/logos/notebook.png" width="88" height="88" alt="Logo de Lithica Notebook"></p>
+<p><img src="../assets/logos/notebook-color.png" width="88" height="88" alt="Logo de Lithica Notebook"></p>
 
 # Lithica Notebook
 

@@ -16,14 +16,14 @@ Local work and offline preparation are central to the field applications. Accoun
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="apps/en/LITHICA_EXPLORER.md"><img src="assets/logos/explorer.png" width="88" height="88" alt="Lithica Explorer logo"></a><br><strong>Explorer</strong><br><sub>Your geological field notebook</sub></td>
-<td align="center" width="33%"><a href="apps/en/LITHICA_MAPPER.md"><img src="assets/logos/mapper.png" width="88" height="88" alt="Lithica Mapper logo"></a><br><strong>Mapper</strong><br><sub>Geological mapping with a stylus</sub></td>
-<td align="center" width="33%"><a href="apps/en/LITHICA_ATLAS.md"><img src="assets/logos/atlas.png" width="88" height="88" alt="Lithica Atlas logo"></a><br><strong>Atlas</strong><br><sub>Geoscience reference at hand</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_EXPLORER.md"><img src="assets/logos/explorer-color.png" width="88" height="88" alt="Lithica Explorer logo"></a><br><strong>Explorer</strong><br><sub>Your geological field notebook</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_MAPPER.md"><img src="assets/logos/mapper-color.png" width="88" height="88" alt="Lithica Mapper logo"></a><br><strong>Mapper</strong><br><sub>Geological mapping with a stylus</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_ATLAS.md"><img src="assets/logos/atlas-color.png" width="88" height="88" alt="Lithica Atlas logo"></a><br><strong>Atlas</strong><br><sub>Geoscience reference at hand</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="apps/en/LITHICA_NOTEBOOK.md"><img src="assets/logos/notebook.png" width="88" height="88" alt="Lithica Notebook logo"></a><br><strong>Notebook</strong><br><sub>Read, annotate, study and compute</sub></td>
-<td align="center" width="33%"><a href="apps/en/LITHICA_GEOTECH.md"><img src="assets/logos/geotech.png" width="88" height="88" alt="Lithica GeoTech logo"></a><br><strong>GeoTech</strong><br><sub>Geotechnical reference and assessment</sub></td>
-<td align="center" width="33%"><a href="apps/en/LITHICA_CLOUD_SYNC.md"><img src="assets/logos/cloud-sync.png" width="88" height="88" alt="Lithica Cloud Sync logo"></a><br><strong>Cloud Sync</strong><br><sub>From field backups to QGIS</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_NOTEBOOK.md"><img src="assets/logos/notebook-color.png" width="88" height="88" alt="Lithica Notebook logo"></a><br><strong>Notebook</strong><br><sub>Read, annotate, study and compute</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_GEOTECH.md"><img src="assets/logos/geotech-color.png" width="88" height="88" alt="Lithica GeoTech logo"></a><br><strong>GeoTech</strong><br><sub>Geotechnical reference and assessment</sub></td>
+<td align="center" width="33%"><a href="apps/en/LITHICA_CLOUD_SYNC.md"><img src="assets/logos/cloud-sync-color.png" width="88" height="88" alt="Lithica Cloud Sync logo"></a><br><strong>Cloud Sync</strong><br><sub>From field backups to QGIS</sub></td>
 </tr>
 </table>
 

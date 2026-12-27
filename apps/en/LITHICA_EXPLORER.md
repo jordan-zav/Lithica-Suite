@@ -1,6 +1,6 @@
 [Español](../LITHICA_EXPLORER.md) · **English**
 
-<p><img src="../../assets/logos/explorer.png" width="88" height="88" alt="Lithica Explorer logo"></p>
+<p><img src="../../assets/logos/explorer-color.png" width="88" height="88" alt="Lithica Explorer logo"></p>
 
 # Lithica Explorer
 

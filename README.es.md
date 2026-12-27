@@ -16,14 +16,14 @@ El trabajo local y la preparación offline son centrales en las aplicaciones de 
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="apps/LITHICA_EXPLORER.md"><img src="assets/logos/explorer.png" width="88" height="88" alt="Logo de Lithica Explorer"></a><br><strong>Explorer</strong><br><sub>Tu cuaderno de campo geológico</sub></td>
-<td align="center" width="33%"><a href="apps/LITHICA_MAPPER.md"><img src="assets/logos/mapper.png" width="88" height="88" alt="Logo de Lithica Mapper"></a><br><strong>Mapper</strong><br><sub>Cartografía geológica con lápiz</sub></td>
-<td align="center" width="33%"><a href="apps/LITHICA_ATLAS.md"><img src="assets/logos/atlas.png" width="88" height="88" alt="Logo de Lithica Atlas"></a><br><strong>Atlas</strong><br><sub>Referencia geocientífica a mano</sub></td>
+<td align="center" width="33%"><a href="apps/LITHICA_EXPLORER.md"><img src="assets/logos/explorer-color.png" width="88" height="88" alt="Logo de Lithica Explorer"></a><br><strong>Explorer</strong><br><sub>Tu cuaderno de campo geológico</sub></td>
+<td align="center" width="33%"><a href="apps/LITHICA_MAPPER.md"><img src="assets/logos/mapper-color.png" width="88" height="88" alt="Logo de Lithica Mapper"></a><br><strong>Mapper</strong><br><sub>Cartografía geológica con lápiz</sub></td>
+<td align="center" width="33%"><a href="apps/LITHICA_ATLAS.md"><img src="assets/logos/atlas-color.png" width="88" height="88" alt="Logo de Lithica Atlas"></a><br><strong>Atlas</strong><br><sub>Referencia geocientífica a mano</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%"><a href="apps/LITHICA_NOTEBOOK.md"><img src="assets/logos/notebook.png" width="88" height="88" alt="Logo de Lithica Notebook"></a><br><strong>Notebook</strong><br><sub>Lee, anota, estudia y calcula</sub></td>
-<td align="center" width="33%"><a href="apps/LITHICA_GEOTECH.md"><img src="assets/logos/geotech.png" width="88" height="88" alt="Logo de Lithica GeoTech"></a><br><strong>GeoTech</strong><br><sub>Consulta y evaluación geotécnica</sub></td>
-<td align="center" width="33%"><a href="apps/LITHICA_CLOUD_SYNC.md"><img src="assets/logos/cloud-sync.png" width="88" height="88" alt="Logo de Lithica Cloud Sync"></a><br><strong>Cloud Sync</strong><br><sub>Del respaldo de campo a QGIS</sub></td>
+<td align="center" width="33%"><a href="apps/LITHICA_NOTEBOOK.md"><img src="assets/logos/notebook-color.png" width="88" height="88" alt="Logo de Lithica Notebook"></a><br><strong>Notebook</strong><br><sub>Lee, anota, estudia y calcula</sub></td>
+<td align="center" width="33%"><a href="apps/LITHICA_GEOTECH.md"><img src="assets/logos/geotech-color.png" width="88" height="88" alt="Logo de Lithica GeoTech"></a><br><strong>GeoTech</strong><br><sub>Consulta y evaluación geotécnica</sub></td>
+<td align="center" width="33%"><a href="apps/LITHICA_CLOUD_SYNC.md"><img src="assets/logos/cloud-sync-color.png" width="88" height="88" alt="Logo de Lithica Cloud Sync"></a><br><strong>Cloud Sync</strong><br><sub>Del respaldo de campo a QGIS</sub></td>
 </tr>
 </table>
 

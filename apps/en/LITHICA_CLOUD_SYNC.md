@@ -1,6 +1,6 @@
 [Español](../LITHICA_CLOUD_SYNC.md) · **English**
 
-<p><img src="../../assets/logos/cloud-sync.png" width="88" height="88" alt="Lithica Cloud Sync logo"></p>
+<p><img src="../../assets/logos/cloud-sync-color.png" width="88" height="88" alt="Lithica Cloud Sync logo"></p>
 
 # Lithica Cloud Sync
 

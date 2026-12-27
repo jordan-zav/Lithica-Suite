@@ -1,6 +1,6 @@
 [Español](../LITHICA_ATLAS.md) · **English**
 
-<p><img src="../../assets/logos/atlas.png" width="88" height="88" alt="Lithica Atlas logo"></p>
+<p><img src="../../assets/logos/atlas-color.png" width="88" height="88" alt="Lithica Atlas logo"></p>
 
 # Lithica Atlas
 
