@@ -4,6 +4,8 @@
 
 # Lithica Cloud Sync
 
+<img src="../assets/showcase/cloud-sync-banner.es.webp" width="100%" alt="Lithica Cloud Sync">
+
 **Del respaldo de campo a QGIS.** Encuentra y abre en QGIS las copias de proyectos que Explorer y Mapper han guardado en tu Google Drive.
 
 ## Qué puedes hacer
@@ -12,19 +14,22 @@
 - Inventario agrupado de respaldos y búsqueda local después de actualizar la lista.
 - Descarga y validación del proyecto seleccionado.
 - Carga de capas y tablas GeoPackage para consulta en QGIS.
+- Copias locales que abren sin conexión y aviso de versiones nuevas en Drive.
+- Fotos, videos y audios ordenados por estación, junto a los datos tomados en el punto.
+- Interfaz en español o inglés; en Windows la sesión de Google se conserva.
 
 ## Uso y disponibilidad
 
 Requiere QGIS 3.34 o posterior. El acceso a Drive es de solo lectura: los cambios realizados en QGIS no regresan automáticamente a Explorer o Mapper. Conserva respaldos independientes de tus campañas.
 
-**Estado:** Plugin QGIS · v2.0.4.
+**Estado:** Plugin QGIS · v2.1.0.
 
 [Repositorio público y licencia](https://github.com/jordan-zav/Lithica-Cloud-Sync).
 
-[Descargar ZIP 2.0.4](https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.0.4/Lithica.Cloud.Sync-2.0.4.zip). El permiso OAuth del plugin es de solo lectura, drive.readonly.
+[Descargar ZIP 2.1.0](https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.0/Lithica.Cloud.Sync-2.1.0.zip). El permiso OAuth del plugin es de solo lectura, drive.readonly.
 
 [Más información en GisGeo Dev](https://gisgeo.dev/es/portfolio/lithica-cloud-sync/).
 
-<a href="https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.0.4/Lithica.Cloud.Sync-2.0.4.zip"><img src="../assets/badges/qgis-es.svg" width="260" alt="Download Cloud Sync"></a>
+<a href="https://github.com/jordan-zav/Lithica-Cloud-Sync/releases/download/v2.1.0/Lithica.Cloud.Sync-2.1.0.zip"><img src="../assets/badges/qgis-es.svg" width="260" alt="Download Cloud Sync"></a>
 
 [Descargas y acceso](../RELEASES.md) · [Todas las herramientas](../README.es.md).
